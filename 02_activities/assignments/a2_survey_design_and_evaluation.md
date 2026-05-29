@@ -40,29 +40,74 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `2`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of our survey is to, in a timely manner, gather data on the political opinions of Canadian voters in order to conduct follow up analyses to help us understand what voters want from our party and its leader.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target population = all registered Canadian voters
+Sampling frame = all registered Canadian voters with a telephone address on file with my political party
+Sampling units = Each individual telephone address on file with my political party
+Observational units = Each individual respondent
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
+1. Thinking about the upcoming federal election, which one of the following issues matters most to you when deciding how to vote?"
+    Cost of living 
+    Healthcare 
+    Housing affordability 
+    Jobs and the economy 
+    Climate and environment 
+    Immigration 
+    National security 
+    Other (specify) 
+
+2. Overall, how favourable or unfavourable is your opinion of my party?"
+    Very favourable 
+    Somewhat favourable 
+    Somewhat unfavourable 
+    Very unfavourable 
+
+3. Which one of these qualities matters most to you in a party leader?"
+    Is honest and trustworthy 
+    Understands the needs of the people 
+    Is a strong and decisive leader 
+    Has realistic plans for the country 
+    Can work with others to get things done
+
+4. How well does the phrase 'has the qualities Canada needs in a leader' describe my parties leader?"
+    Very well 
+    Somewhat well 
+    Not very well 
+    Not at all well 
+
+5. If the federal election were held today, on a scale from 0 to 10, how likely are you to vote for my party, where 0 means 'definitely would not' and 10 means 'definitely would'?"
+
+6. What is your age range?
+    under 25
+    26-30
+    31-40
+    41-50
+    51-60
+    60+
+
+7. What is your primary language?
+    English
+    French
+    Other (specify)
+
+8. What provide/territory are you from?
+
+9. What is your gender identity
+    male
+    female
+    Other (specify)
+
 10. write your question here... (optional)
 ```
 
@@ -71,7 +116,31 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type = Stratified simple random sample
+
+2. Sample size = 16,149
+
+3. Target population = All people aged 15+ in Canada
+
+4. Sampling frame = All people aged 15+ with a phone number linked to their address whose data was available to statistics Canada
+
+5. Survey mode(s) = electronically as a self-completed questionnaire as well as via computer assisted telephone interviews
+
+6. Timeline = September 2018 to December 2018 (4 months)
+
+7. Response rate = 41.9%
+
+8. Weights = 1909.90271843 per 1 respondent
+
+9. Data processing = Output of surveys was transferred to Ottowa. Write in answers were coded into categories. Then derived variables were created by collapsing or combining questionnaire items. 
+
+10. Cleaning, imputation, etc = Some item-non responses had imputed values calculated (although some were handled via a non-response code). Specifically for the GVP donor imputation were used to fill in missing data for some item and partial non-responses. For cleaing all out of scope, duplicate and complete non-response records were removed using a "on-path" top-down flow editing strategy
+
+11. Sources of error = data is subject to both sampling and non-sampling error. For sampling error telephone numbers belonging to the same valid address were grouped together on the survey frame. However, for a few cases, the grouping of those telephone numbers might be erroneous (i.e., all the telephone numbers grouped together do not belong to the same household). They provide guidelines for calculating and interpreting sampling error but not actual statistics. Random non-sampling error may include Interviewers may misunderstand instructions, respondents may make errors in answering questions, the answers may be incorrectly entered into the EQ system, errors due to the effect of non-response and errors may be introduced in the processing and tabulation of the data. 
+
+12. Limitations, known biases, etc = The survey excludes people in all the territories which limits the frame coverage. The design used stratfied sampling but the sampling fractions significantly differed between strata which means variances can have practically no meaning due to the large weights used. Confirmed non-volunteers were dropped and this proportion varied significantly between provinces meaning analyses on non-volunteering cannot be conducted. The weighted income distribution was skewed towards the higher end meaning the survey mostly captures higher income people. Non-responde bias (only 41.9% response rate). There are large imputation percentages for some variables (for example additional donoation = 56.1% imputed) which can reduce variability and amplify bias. There are other non-sampling errors discussed above in sources of error.
+
+13. Link to documentation and any additional sources used = https://www150.statcan.gc.ca/n1/pub/45-25-0001/cat5/c33_2018.zip
 ```
 
 ## Rubric
